@@ -1,5 +1,5 @@
 // The card's address field decisions, kept out of the component so a unit test can hold them: which placeholder a
-// kind's field shows, and when a "My own system" card with no address says turns would still go to the vendor.
+// kind's field shows, and when a "Custom server" card with no address says turns would still go to the vendor.
 import { describe, expect, it } from 'vitest';
 import { baseUrlPlaceholder, needsOwnAddressNotice } from '../ProvidersSection';
 
@@ -17,7 +17,7 @@ describe('a provider card address field', () => {
 });
 
 describe('the "no address yet" notice', () => {
-  it('shows when My own system is chosen with nothing typed', () => {
+  it('shows when Custom server is chosen with nothing typed', () => {
     expect(needsOwnAddressNotice(true, undefined)).toBe(true);
     expect(needsOwnAddressNotice(true, '')).toBe(true);
     expect(needsOwnAddressNotice(true, '   ')).toBe(true);

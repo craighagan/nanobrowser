@@ -49,7 +49,7 @@ export function baseUrlPlaceholder(kind: ProviderKind, defaultBaseUrl?: string):
 }
 
 /**
- * Whether the card says "no address yet": "My own system" chosen with nothing typed still sends turns to the
+ * Whether the card says "no address yet": "Custom server" chosen with nothing typed still sends turns to the
  * provider's own API, so the card says so until an address is entered.
  */
 export function needsOwnAddressNotice(selfHosted: boolean, baseUrl?: string): boolean {
